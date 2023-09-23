@@ -1,4 +1,4 @@
-# Il s'agit d'un repository comprenant toutes mes documentations.
+# Il s'agit d'un wiki comprenant toutes mes documentations.
 
 Ces documentations sont liées à mon parcours, il y a 2 sous-parties dans les docs. Une partie est plus liés au développement et l'autre plus au réseaux.
 
