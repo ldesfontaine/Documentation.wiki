@@ -1,7 +1,6 @@
 ---
 ### Liens utiles
-- [Portfolio](lien_vers_votre_portfolio)
-- [LinkedIn](lien_vers_votre_profil_LinkedIn)
+- [Portfolio](portfolio.ldesfontaine.me)
+- [LinkedIn](https://www.linkedin.com/in/lucas-desfontaine-79370a23a/)
 ---
-
-© -<script>document.write(new Date().getFullYear())</script> Desfontaine Lucas
+© Desfontaine Lucas
