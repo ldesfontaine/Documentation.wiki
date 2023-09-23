@@ -1,5 +1,5 @@
 * [Developpement](https://github.com/ldesfontaine/Documentation/blob/main/Dev/README.md)
- 1. [Lamp_installer.md](https://github.com/ldesfontaine/Documentation/blob/main/Dev/Lamp_installer.md)
+ 1. [Lamp_installer.md](https://github.com/ldesfontaine/Documentation/wiki/(LINUX)-Installation-d'un-projet-laravel-(php8.0)-&-composer-&-npm)
  2. [laravel_install.md](https://github.com/ldesfontaine/Documentation/blob/main/Dev/laravel_install.md)
 * [Réseaux](https://github.com/ldesfontaine/Documentation/blob/main/Systeme/README.md)
  1. [Chroot.md](https://github.com/ldesfontaine/Documentation/blob/main/Systeme/Chroot.md)
