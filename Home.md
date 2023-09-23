@@ -4,4 +4,4 @@ Ces documentations sont liée a mon parcours, il y a 2 sous parties des docs plu
 
 J'ai crée ces documentations en fonctions de mes différents projets et/ou difficulté que j'ai rencontrée au fur et à mesure de mon parcours.
 
-J’espère que certaine de ces documentations vous aideras ✌️
+J’espère que ces documentations pourront vous aider ✌️
