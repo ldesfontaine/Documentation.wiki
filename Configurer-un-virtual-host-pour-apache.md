@@ -24,7 +24,7 @@ cd /etc/apache2/sites-available
 ```
 sudo cp 000-default.conf nom_de_votre_site.conf
 ```
-![Image Fichier Config](/images/vhost/config.png )
+![Image Fichier Config](/images/vhost/config.png)
 
 ## Voici un exemple de configuration
 ```
